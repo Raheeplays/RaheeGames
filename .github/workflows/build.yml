@@ -1,4 +1,4 @@
-name: Build React TSX App
+name: Build React TSX Apps
 
 on:
   push:
